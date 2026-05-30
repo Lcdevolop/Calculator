@@ -1,0 +1,75 @@
+.calculator{
+    background-color: rgb(37, 37, 37);
+    max-width: 25%;
+    height: 450px;
+    border-radius: 10px;
+}
+#place{
+    width: 99%;
+    height: 70px;
+    background-color: rgb(73, 73, 73);
+    border: none;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    text-align: right;
+    font-size: 35px;
+    color: white;
+}
+.buttons{
+    margin: 30px;
+}
+.buttons button{
+    width: 20%;
+    height: 55px;
+    border-radius: 50px;
+    display: flex;
+    flex-direction: column;
+    line-height: 10px;
+    text-align: center;
+    padding-top: 20px;
+    font-size: 25px;
+    margin-top: 10px;
+    border: none;
+    background-color: rgb(121, 120, 120);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover{
+    background-color: white;
+    color: black;
+}
+button:active{
+    background-color: black;
+    color: white;
+}
+.orange{
+    background-color: orange !important;
+}
+.orange:hover{
+    background-color: white !important;
+}
+.orange:active{
+    background-color: black !important;
+}
+.part-2{
+    position: relative;
+    left: 70px;
+    bottom: 325px;
+}
+.part-3{
+    position: relative;
+    left: 140px;
+    bottom: 585px;
+}
+.part-4{
+    position: relative;
+    left: 210px;
+    bottom: 910px;
+}
+.deleteAll{
+    width: 45% !important;
+}
+.deleteOne{
+    width: 45% !important;
+}
