@@ -1,12 +1,23 @@
-.calculator{
+body {
+    background-color: black;
+}
+
+.calculator {
     background-color: rgb(37, 37, 37);
     max-width: 25%;
-    height: 450px;
+    height: 420px;
     border-radius: 10px;
+    box-shadow: 1px 1px 10px 10px white;
+    display: flex;
+    flex-direction: column;
+    justify-self: center;
+    position: relative;
+    top: 100px;
 }
-#place{
-    width: 99%;
-    height: 70px;
+
+#place {
+    width: 98.7%;
+    height: 50px;
     background-color: rgb(73, 73, 73);
     border: none;
     border-top-left-radius: 10px;
@@ -15,10 +26,12 @@
     font-size: 35px;
     color: white;
 }
-.buttons{
+
+.buttons {
     margin: 30px;
 }
-.buttons button{
+
+.buttons button {
     width: 20%;
     height: 55px;
     border-radius: 50px;
@@ -35,41 +48,52 @@
     font-weight: bold;
     cursor: pointer;
 }
-button:hover{
+
+button:hover {
     background-color: white;
     color: black;
+    box-shadow: 1px 1px 10px 10px blue;
 }
-button:active{
+
+button:active {
     background-color: black;
     color: white;
 }
-.orange{
+
+.orange {
     background-color: orange !important;
 }
-.orange:hover{
+
+.orange:hover {
     background-color: white !important;
 }
-.orange:active{
+
+.orange:active {
     background-color: black !important;
 }
-.part-2{
+
+.part-2 {
     position: relative;
     left: 70px;
     bottom: 325px;
 }
-.part-3{
+
+.part-3 {
     position: relative;
     left: 140px;
     bottom: 585px;
 }
-.part-4{
+
+.part-4 {
     position: relative;
     left: 210px;
     bottom: 910px;
 }
-.deleteAll{
+
+.deleteAll {
     width: 45% !important;
 }
-.deleteOne{
+
+.deleteOne {
     width: 45% !important;
 }
